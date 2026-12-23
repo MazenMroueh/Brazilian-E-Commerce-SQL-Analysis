@@ -342,6 +342,7 @@ Mazen Mroueh
 Data Science | Data Analytics | SQL | Python | Machine Learning
 
 LinkedIn: https://www.linkedin.com/in/mazen-k-mroueh-427667289/
+
 GitHub: https://github.com/MazenMroueh
 
 ---
