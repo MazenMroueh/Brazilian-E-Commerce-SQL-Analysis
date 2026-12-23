@@ -1,0 +1,43 @@
+# ==========================================
+# Brazilian E-Commerce SQL Analysis
+# ==========================================
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# MySQL logs and backups
+*.log
+*.sql.bak
+*.dump
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Local database files
+*.sqlite
+*.sqlite3
+*.db
