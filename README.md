@@ -270,54 +270,54 @@ USE ecommerce_bi;
 SHOW TABLES;
 
 SELECT COUNT(*) AS total_orders
-FROM orde*s;
+FROM orders;
 ```
 
 ---
 
-## 💡 SQL Concepts an* Techniques
+## 💡 SQL Concepts and Techniques
 
-### Database Manageme*t
+### Database Management
 
 1. Relational Database Design
-2* Database Normalization
-3. Primary*and Foreign Keys
-4. Data Integrity*
+2. Database Normalization
+3. Primary and Foreign Keys
+4. Data Integrity
 ### Data Preparation
 
-1. CSV Data*Import
+1. CSV Data Import
 2. Data Quality Checks
-3. M*ssing Value Identification
-4. Dupl*cate Detection
+3. Missing Value Identification
+4. Duplicate Detection
 5. Data Cleaning
 
-#*# Business Analytics
+### Business Analytics
 
-1. Aggregate*Functions
-2. Grouping and Filterin*
+1. Aggregate Functions
+2. Grouping and Filtering
 3. Multi-table Joins
-4. Revenue A*alysis
+4. Revenue Analysis
 5. Customer Analytics
-6. Pr*duct and Seller Performance
+6. Product and Seller Performance
 
-### A*vanced SQL
+### Advanced SQL
 
 1. Views
-2. Stored Pro*edures
+2. Stored Procedures
 3. Triggers
 4. Indexing
-5. *uery Optimization
-6. Execution Pla* Analysis
+5. Query Optimization
+6. Execution Plan Analysis
 
 ---
 
-## 🚀 Future Impro*ements
+## 🚀 Future Improvements
 
-Potential enhancements inc*ude:
+Potential enhancements include:
 
-1. Reproduce and validate al* SQL analysis results.
-2. Develop *dditional customer segmentation an*lysis.
-3. Investigate customer ret*ntion and repeat purchasing behavi*r.
+1. Reproduce and validate all SQL analysis results.
+2. Develop additional customer segmentation analysis.
+3. Investigate customer retention and repeat purchasing behavior.
 4. Explore delivery delays and *7. Document verified business insights and recommendations.
 
 ---
