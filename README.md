@@ -313,12 +313,13 @@ FROM orders;
 
 ## 🚀 Future Improvements
 
-Potential enhancements include:
+Future improvements could focus on:
 
-1. Reproduce and validate all SQL analysis results.
-2. Develop additional customer segmentation analysis.
-3. Investigate customer retention and repeat purchasing behavior.
-4. Explore delivery delays and *7. Document verified business insights and recommendations.
+1. Enhancing SQL query efficiency and validating analytical results.
+2. Implementing advanced customer segmentation using RFM (Recency, Frequency, Monetary) analysis.
+3. Exploring customer retention trends and repeat purchase behavior.
+4. Evaluating logistics performance, delivery delays, and order fulfillment efficiency.
+5. Developing data-driven recommendations to improve sales performance, customer experience, and operational efficiency.
 
 ---
 
